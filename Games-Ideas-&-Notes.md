@@ -1,14 +1,11 @@
 # Games
-
-* [Class Struggle board_game](https://en.wikipedia.org/wiki/Class_Struggle_(board_game))
 * [Dakon](https://en.wikipedia.org/wiki/Southeast_Asian_mancala), which we play in Indonesia (and plenty in Southeast Asia it seems)
 * [Korean Skipping Game](https://www.youtube.com/watch?v=cTzfAUpixn8)
-
 * [Protest Games Wiki](http://www.protestgames.org)
 ## Games About Difficult Subjects 
 ### Colonialism 
-* [Puerto Rico](https://www.boardgamegeek.com/boardgame/3076/puerto-rico) - Colonialism
-* [Struggle of Empires](https://boardgamegeek.com/boardgame/9625/struggle-empires) - Colonialism (slightly)
+* [Puerto Rico](https://www.boardgamegeek.com/boardgame/3076/puerto-rico)
+* [Struggle of Empires](https://boardgamegeek.com/boardgame/9625/struggle-empires) - slightly
 ### Slavery
 * [Freedom](https://www.academygames.com/pages/freedom)
 * [This Guilty Land](https://hollandspiele.com/products/this-guilty-land)
@@ -16,6 +13,9 @@
 * [Probationary](http://probationary.co.uk)
 ### Mental Health
 * [Side Effects](https://www.pillboxgames.com)
+### Class Inequality 
+* [Class Struggle](https://en.wikipedia.org/wiki/Class_Struggle_(board_game))
+
 
 
 # Ideas
