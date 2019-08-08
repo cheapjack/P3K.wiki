@@ -13,7 +13,7 @@
 * [Freedom](https://www.academygames.com/pages/freedom)
 * [This Guilty Land](https://hollandspiele.com/products/this-guilty-land)
 ### Probation
-** [Probationary](http://probationary.co.uk) - Probation
+* [Probationary](http://probationary.co.uk) - Probation
 
 
 # Ideas
