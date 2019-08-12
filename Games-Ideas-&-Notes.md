@@ -22,9 +22,9 @@
 * [Pank-A-Squith](http://www.bbc.co.uk/ahistoryoftheworld/objects/vwxdD535TwqWrr1hqQBMbw)
 
 ## Blogs about (board) games
-* (https://cliosboardgames.wordpress.com/)
-* (http://analoggamestudies.org)
-* (https://www.manchestergamestudies.org)
+* https://cliosboardgames.wordpress.com
+* http://analoggamestudies.org
+* https://www.manchestergamestudies.org
 
 # Ideas
 * 3D Snakes & Ladders (Normal snakes and ladders for creative industries implies simple success or fails, when real independent creative success is much more multiple and overlapping, where one persons failure is another's success. A 3d version might be better :)
