@@ -26,6 +26,7 @@
 * http://analoggamestudies.org
 * https://www.manchestergamestudies.org
 * http://faidutti.com/blog/
+* https://olh.openlibhums.org/articles/10.16995/olh.211/
 
 # Ideas
 * 3D Snakes & Ladders (Normal snakes and ladders for creative industries implies simple success or fails, when real independent creative success is much more multiple and overlapping, where one persons failure is another's success. A 3d version might be better :)
