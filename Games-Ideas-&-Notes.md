@@ -16,7 +16,9 @@
 * [Side Effects](https://www.pillboxgames.com)
 ### Class Inequality 
 * [Class Struggle](https://en.wikipedia.org/wiki/Class_Struggle_(board_game))
-
+### Suffrage
+* [Suffragetto](http://pwp.gatech.edu/suffragetto/)
+* [Pank-A-Squith](http://www.bbc.co.uk/ahistoryoftheworld/objects/vwxdD535TwqWrr1hqQBMbw)
 
 
 # Ideas
