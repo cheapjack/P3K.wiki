@@ -7,6 +7,7 @@
 * [Puerto Rico](https://www.boardgamegeek.com/boardgame/3076/puerto-rico)
 * [Struggle of Empires](https://boardgamegeek.com/boardgame/9625/struggle-empires) - slightly
 * [An Infamous Traffic](https://boardgamegeek.com/boardgame/206490/infamous-traffic) - Opium wars
+* [Colonialism] (https://boardgamegeek.com/boardgame/67917/colonialism)
 ### Slavery
 * [Freedom](https://www.academygames.com/pages/freedom)
 * [This Guilty Land](https://hollandspiele.com/products/this-guilty-land)
