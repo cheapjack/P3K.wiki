@@ -31,3 +31,9 @@
 # Ideas
 * 3D Snakes & Ladders (Normal snakes and ladders for creative industries implies simple success or fails, when real independent creative success is much more multiple and overlapping, where one persons failure is another's success. A 3d version might be better :)
 * Card game based on Notes from workshops
+
+# Other Projects
+
+ * [Discard Studies Resources and Syllabi](https://discardstudies.com/resources/syllabi/) Useful collection of studies and courses relating to Waste
+ * [Parasite Seeing](https://para-site-seeing.org/) Social Media for insect vectors
+ * Prototype Instagram account [HDPETRA](https://www.instagram.com/hdpetra/) to represent the life cycle of different recyclable materials
