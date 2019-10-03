@@ -3,6 +3,8 @@
 * [Korean Skipping Game](https://www.youtube.com/watch?v=cTzfAUpixn8)
 * [Protest Games Wiki](http://www.protestgames.org)
 ## Games About Difficult Subjects 
+### Civil Rights 
+* [Civil Rights & Freedom Fights](http://slyrabbit.net/civil-rights-freedom-fights-xp/)
 ### Colonialism 
 * [Puerto Rico](https://www.boardgamegeek.com/boardgame/3076/puerto-rico)
 * [Struggle of Empires](https://boardgamegeek.com/boardgame/9625/struggle-empires) - slightly
