@@ -23,6 +23,9 @@
 * [Suffragetto](http://pwp.gatech.edu/suffragetto/)
 * [Pank-A-Squith](http://www.bbc.co.uk/ahistoryoftheworld/objects/vwxdD535TwqWrr1hqQBMbw)
 
+### War
+* [The Grizzled](https://www.boardgamequest.com/the-grizzled-review/)
+
 ## Blogs about (board) games
 * https://cliosboardgames.wordpress.com
 * http://analoggamestudies.org
