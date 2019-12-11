@@ -9,7 +9,15 @@ You can have paid leave for religious holidays
 
 ## Menstrual Leave
 
-## Co-Operative Working and Enterprise
+## Co-Operative Working and Enterprise
+
+A co-operative can be set up by...
 
 ## SME 
+You can start an SME by....
 
+
+## Freedom of working
+
+* How Precarious is your working life?
+* How can your enterprise or business help precarity? 
