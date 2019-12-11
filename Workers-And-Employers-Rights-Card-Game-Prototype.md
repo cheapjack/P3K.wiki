@@ -5,11 +5,16 @@ Prototype card game for workers, employers and policy makers to understand the m
 ## Card List
 
 ## Religious Holidays
-
-You get paid leave for religious holidays. 
-* How could this be improved? 
+* Description - You get paid leave for religious holidays. 
+* Conditions
+* Questions
+  * How could this be improved? 
 
 ## Menstrual Leave
+* Description
+* Conditions
+* Questions
+
 
 ## Co-Operative Working and Enterprise
 
@@ -26,7 +31,7 @@ You can start an SME by....
 * How Precarious is your working life?
 * How can your enterprise or business help precarity? 
 
-## Are there Unions for Creative Industry?
+## Are there Unions for Creative Industry?
 
 ## How can the self employed support climate strike action?
 
