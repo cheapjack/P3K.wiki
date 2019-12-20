@@ -1,8 +1,11 @@
 Prototype card game for workers, employers and policy makers to understand the messy precarious worlds of labor relations in the creative industries.
 
-
-
 ## Card List
+
+## Religious holiday benefit
+* Description
+* Conditions
+* Questions
 
 ## Religious Holidays
 * Description - You get paid leave for religious holidays. 
@@ -10,11 +13,15 @@ Prototype card game for workers, employers and policy makers to understand the m
 * Questions
   * How could this be improved? 
 
+## Contract
+
 ## Menstrual Leave
-* Description
+* Description: legally there, but rarely implemented 
 * Conditions
 * Questions
 
+## Working hours
+As a freelancer, how do you count your working hours?
 
 ## Co-Operative Working and Enterprise
 
