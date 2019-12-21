@@ -1,31 +1,95 @@
 Prototype card game for workers, employers and policy makers to understand the messy precarious worlds of labor relations in the creative industries.
 
-## Card List
+## Issues (card list)?
+1. Working hours
+1. Contract
+1. Late or non payment
+1. Menstrual leave
+1. "Passion" & "hard work"
+1. Occupational health & safety
+1. Document retention (penahanan dokumen), e.g. birth/graduation certificate
+1. Overtime (lembur)
+1. Fee (upah)
+1. Legal aid
+1. Partners or workers?
+1. Free lance
+1. Tools: who pay for them?
+1. Unions
+1. Cooperatives
+1. Religious holidays
+1. Religious holiday benefit (Tunjangan Hari Raya, THR)
+1. Supporting a cause when you're precarious
+1. How much time & money do you spend commuting?
+1. What takes up most of your budget?
+1. What takes up most of your time?
+1. Open source tools?
 
-## Religious holiday benefit
-* Description
-* Conditions
-* Questions
+***
 
-## Religious Holidays
+## Working hours
+As a freelancer, how do you count your working hours?
+
+## Contract
+
+## Late or non payment
+
+
+## Menstrual leave
+
+## "Passion" & "hard work"
+
+
+## Occupational health & safety
+
+
+## Document retention (penahanan dokumen), e.g. birth/graduation certificate
+
+
+## Overtime (lembur)
+
+
+## Fee (upah)
+
+
+## Legal aid
+
+
+## Partners or workers?
+
+
+## Free lance
+
+
+## Tools: computer, software, who pay for them?
+
+
+## Unions
+
+
+## Cooperatives
+In Indonesia, unfortunately, cooperatives are difficult to set up, requiring at least 20 members. 
+
+
+## Religious holidays
 * Description - You get paid leave for religious holidays. 
 * Conditions
 * Questions
   * How could this be improved? 
 
-## Contract
-
-## Menstrual Leave
-* Description: legally there, but rarely implemented 
+## Religious holiday benefit (Tunjangan Hari Raya, THR)
+* Description
 * Conditions
 * Questions
 
-## Working hours
-As a freelancer, how do you count your working hours?
 
-## Co-Operative Working and Enterprise
+## Supporting a cause when you're precarious
 
-A co-operative can be set up by...
+
+## How much time & money do you spend commuting?
+
+
+## Open source tools?
+The tools you use to work remotely, sometimes across different timezones?
 
 ## SME 
 You can start an SME by....
@@ -44,5 +108,6 @@ You can start an SME by....
 
 
 
+# References
 
 
