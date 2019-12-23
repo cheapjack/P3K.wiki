@@ -30,16 +30,22 @@ Prototype card game for workers, employers and policy makers to understand the m
 As a freelancer, how do you count your working hours?
 
 ## Contract
+A lot of freelancers work without contract* and thus minimal legal protection. 
+*According to a 2018 survey done by SINDIKASI, up to 59% freelancers in creative industries work without contract.
 
 ## Late or non payment
 
 
 ## Menstrual leave
 
+
 ## "Passion" & "hard work"
 
 
 ## Occupational health & safety
+
+
+## Who pays for the healthcare when you fall sick, or get into an accident, due to work? 
 
 
 ## Document retention (penahanan dokumen), e.g. birth/graduation certificate
