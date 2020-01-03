@@ -18,7 +18,8 @@
 ### Mental Health
 * [Side Effects](https://www.pillboxgames.com)
 ### Class Inequality 
-* [Class Struggle](https://en.wikipedia.org/wiki/Class_Struggle_(board_game))
+* [Class Struggle](https://en.wikipedia.org/wiki/Class_Struggle_(board_game)) 1978
+* [Kapital!](https://www.france24.com/en/20191225-french-board-game-about-class-struggle-and-politics-sells-out-in-three-weeks) 2019, Another more recent board game about class struggle 
 ### Suffrage
 * [Suffragetto](http://pwp.gatech.edu/suffragetto/)
 * [Pank-A-Squith](http://www.bbc.co.uk/ahistoryoftheworld/objects/vwxdD535TwqWrr1hqQBMbw)
