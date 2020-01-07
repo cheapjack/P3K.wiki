@@ -2,7 +2,7 @@
 * [Dakon](https://en.wikipedia.org/wiki/Southeast_Asian_mancala), which we play in Indonesia (and plenty in Southeast Asia it seems)
 * [Korean Skipping Game](https://www.youtube.com/watch?v=cTzfAUpixn8)
 * [Protest Games Wiki](http://www.protestgames.org)
-## Games About Difficult Subjects 
+## Games About 'Difficult' Subjects 
 ### Civil Rights 
 * [Civil Rights & Freedom Fights](http://slyrabbit.net/civil-rights-freedom-fights-xp/)
 ### Colonialism 
@@ -10,6 +10,10 @@
 * [Struggle of Empires](https://boardgamegeek.com/boardgame/9625/struggle-empires) - slightly
 * [An Infamous Traffic](https://boardgamegeek.com/boardgame/206490/infamous-traffic) - Opium wars
 * [Colonialism](https://boardgamegeek.com/boardgame/67917/colonialism)
+### Proxy Wars & Coups
+Somewhere between war and colonialism
+* [Proxy Wars](https://boardgamegeek.com/boardgame/68945/proxy-wars) Looks interesting here is a [Proxy Wars Explanation in German](https://vimeo.com/54810068)
+* [Coup Détat](https://boardgamegeek.com/boardgame/2174/coup-detat) According to BGG it's a game made hundreds of years ago by political prisoners in France.
 ### Slavery
 * [Freedom](https://www.academygames.com/pages/freedom)
 * [This Guilty Land](https://hollandspiele.com/products/this-guilty-land)
