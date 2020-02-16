@@ -24,6 +24,18 @@ Prototype card game for workers, employers and policy makers to understand the m
 
 1. **Badan usaha & badan hukum**: Apa beda badan usaha dan badan hukum?  
 
+1. **Pajak / Taxes**: Bagaimana kamu menghitung pajak yang harus dibayar?  
+
+1. Koperasi:
+
+1. Serikat:
+
+1. Lembur / Overtime: 
+
+1. Cuti haid: 
+
+1. Perangkat open source:
+
 1. "Hard work"
 
 
