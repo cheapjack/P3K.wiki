@@ -1,4 +1,6 @@
-Prototype card game for workers, employers and policy makers to understand the messy precarious worlds of labor relations in the creative industries.
+Prototype card game for workers, employers and policy makers to understand the messy precarious worlds of labor relations in the creative industries. Scroll down for English version.
+
+## Indonesian version
 
 1. **Jam kerja / Working hours**: Dalam sehari, kamu bekerja berapa jam? Kurang atau lebih dari 8 jam? Kalau seminggu? Kurang atau lebih dari 40 jam? Jika lebih, apakah kamu mendapat upah lembur? 
 
@@ -53,6 +55,55 @@ Prototype card game for workers, employers and policy makers to understand the m
 
 
 
-# References
+## English version
+
+1. **Working hours**: How many hours do you work in a day? Less or more than 8 hours? How about a week? Less or more than 40 hours? If more, do you get overtime pay?
+
+2. **Contract**: Is there a contract for your work? What is specified in it? In addition to making shared agreements regarding the scope of work (including maximum revisions!), time period, wages, rights and obligations, guarantees, intellectual property rights, written agreements in the form of contracts are useful as a safety net when experiencing unexpected things like layoffs, late or non payment, etc.
+
+3. **Expenses**: Monthly, how much do you spend? What takes up the most of your expenditure? Who & what helps reduce your expenses? (For example, living with your parents/relative/partner, etc.)
+
+4. **Support**: If you are laid off, experience late or non payment, or other breach of contract, who do you turn for help to? Do you know that legal aid unions and institutions can help? One of them is the Media Workers Union and Creative Industries for Democracy (SINDIKASI, sindikasi.org), and Legal Aid Institutions.
+
+5. **Commuting**: How much time and money do you spend for commuting? How much does that take up your salary?
+
+6. **Personal document retention**: Are your personal documents being retained? What are the conditions for getting it back? Do you have a copy of the document? What if the document is lost - what is the responsibility? (In Indonesia it is quite common for companies to ask their workers to submit the original copy of their university/school graduation certificate for them to keep until the contract ends.)
+
+7. **Occupational Health & Safety**: Do you get an occupational health and safety guarantee? If you get sick from overtime, such as typhus, depression or mental illness due to working in a conflict area, or an accident at work, who covers the medical expenses?
+* Every worker / worker and his family are entitled to obtain labor social security, in accordance with applicable laws and regulations. One of them is the Work Accident and Death Guarantee Program which is regulated in Government Regulation No. 44 of 2015.
+ 
+8. **Health & mental disorders**: When discussing Occupational Health & Safety (K3), often what is imagined is construction work. However, even though "only" working behind a computer that seems to be low risk, creative sector workers, media and services also have a job safety risk. Not infrequently they experience stress or depression, partly because of the irregular working hours, frequent overtime and revision, payment uncertainty.
+
+9. **Un(der)paid work**: Do you work voluntarily, or with low wages/compensation? Do you support the work that they do? Is it balanced with your workload or hours? How is your working condition? Who covers the costs of transportation, your food? What about other people in the organization, how much are they paid? Is there economic discussion and division or fair working hours? 
+
+10. **Equipment**: Who provides, finances your work tools & equipment? For example, if you do social media management or video editing, who finances your computer, cellphone, camera, photo / video editing software, etc.?
+
+11. **Wage**: Are the wages you get below, appropriate, or above the minimum wage? If you work freelance, how do you calculate, negotiate your wages? Do you calculate the maintenance costs for your equipment (computer, software, etc.)?
+
+12. **Remote working / work outside the office**: Usually, the costs of renting space, internet, electricity, water, computers, software, are borne by the employer's office. If you work freelance outside the office, who covers these costs? Have you included these costs in your wages? How do you set your work hours? What if you work late?
+
+13. **Business entities & legal entities**: Is your business entity incorporated? In legal entities (including limited liability companies (PT), cooperatives, associations, foundations), there is a separation of the owner's wealth from the assets of the business entity, so that the owner is only responsible for the assets owned by the legal entity. While in a business entity that is not a legal entity (CV, Firma, UD), there is no separation between the business entity's wealth and the owner's wealth.
+
+14. **Labor Law**: Are you familiar with Law No. 13 of 2013 concerning Employment?
+
+15. **Menstrual leave**: In Law No. 13 of 2013 concerning Manpower, women workers are entitled to menstrual leave on the first and second days of menstruation. 
+
+16. **Taxes**: Do you know what taxes are levied on taxpayers? For central taxes, there are Income Tax (PPh), Value Added Tax (VAT), Luxury Goods Sales Tax (PPnBM), Land & Building Tax (PBB), and Stamp Duty.
+
+17. **Entrepreneur, self-employed, worker: which one am I?** What is entrepreneur? What is the difference with worker? Are you an entrepreneur, partner, worker, or entreployee? Are your positions equal? Or is there a target, hours of work that must be met? * Usually, in partnership, as business actors, there is a joint arrangement and strategy, and there is a sharing of profits from the cooperation. While workers run orders and get paid after the job is complete.
+
+18. **M/Paternity leave:** The regulation regarding maternity leave is regulated in article 82 of Law No. 13 of 2003 concerning Manpower, namely: Female workers are entitled to a break of 1.5 months before giving birth and 1.5 months after giving birth according to the calculation of the obstetrician or midwife, totaling 3 months. Does your company give maternity leave, or does a female worker who is pregnant gets terminated and be considered to have her career finished?
+
+19. **Union**: Have you ever faced work conflicts such as late or unpaid wages, unilateral layoffs without compensation, sexual harassment by colleagues, and so on? Workers' unions provide protection and defense in terms of employment, including assistance, advocacy, and educational programs. Every worker has the right to form and become a member of a union. For creative industry workers and the media, there is the Creative Media & Industry Workers Union for Democracy (SINDIKASI).
+
+19. **Employees, staff, consultant, laborers?** What is the difference between employees, staff, employees, laborers? Are artists, designers, journalists, developers, managers also workers?
+
+20. **Intellectual Property Rights (IPR)**: What is included in IPR? IPR in Indonesia can be broadly divided into two, namely Copyright (Copyright), and Industrial Property Rights, which includes Patents, Industrial Design, Trademark, Countermeasures of fraudulent competition practices, integrated circuit layout design (DTLST), and Trade Secrets. To register IPR, it can be directly to the Director General of Intellectual Property Rights, or through the Regional Office of the Ministry of Law and Human Rights throughout Indonesia, or through the registered Legal Counsel of IPR Consultants.
+
+21. **Copyright & Creative Commons (CC)**: Can we take pictures, music, videos from the Internet for our work? What if I, as the creator of the work, want to share my creation and invite people to use it, as long as it is not for commercial purposes? Can I get income from my work using CC? * See creativecommons.or.id, and Law No. 28 of 2014 Copyright
+
+23. **Pay with "exposure"**: Have you been asked to work, or have your work been used, for a fee "exposure"? What do you get from that "exposure"? What did they get from your work? Is this for a non-profit organization? Even though they may say it is not yet profitable, business is still business, not a non-profit (and even for non-profit, there is a difference between small-scale grassroot and multinational NPO with stable funding).
+
+24. **Revisions**: Do you limit the number of revisions in your work contract? Do you specify the scope of work and revisions in your work contract? Do you have a work contract? Without the written agreement up front, the employer can ask for revisions many times. Not only can that be very tiring, it can also you work extra without being paid
 
 
